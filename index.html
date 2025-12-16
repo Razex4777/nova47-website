@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nova-47 is a comprehensive Discord bot with AI chat, image generation, economy system, and cross-server networking features to enhance your Discord server experience.">
+    
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nova47.netlify.app/">
+    <meta property="og:title" content="Nova-47 | Advanced AI Discord Bot">
+    <meta property="og:description" content="Nova-47 is a comprehensive Discord bot with AI chat, image generation, economy system, and cross-server networking features to enhance your Discord server experience.">
+    <meta property="og:image" content="https://nova47.netlify.app/images/nova-logo.png">
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nova-47 | Advanced AI Discord Bot">
+    <meta name="twitter:description" content="Nova-47 is a comprehensive Discord bot with AI chat, image generation, economy system, and cross-server networking features to enhance your Discord server experience.">
+    <meta name="twitter:image" content="https://nova47.netlify.app/images/nova-logo.png">
+    
+    <!-- Discord Embed Meta Tags -->
+    <meta name="theme-color" content="#5865F2">
+    
+    <title>Nova-47 | Advanced AI Discord Bot</title>
+    <link rel="icon" href="images/nova-logo.png" type="image/png">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/text-carousel.css">
+    <link rel="stylesheet" href="css/icon-animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="particles-container" id="particles-js"></div>
+    
+    <!-- Top.gg Vote Button -->
+    <div class="topgg-vote-btn">
+        <a href="https://top.gg/bot/1339242638892601405/vote" target="_blank" class="vote-btn">
+            <div class="vote-icon">
+                <i class="fas fa-arrow-up"></i>
+            </div>
+            <span class="vote-text">Vote on Top.gg</span>
+        </a>
+    </div>
+    
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/nova-logo.png" alt="Nova-47 Logo" class="logo-img">
+                <span>NOVA-47</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#documentation" class="nav-link">Documentation</a>
+                <a href="changelog.html" class="nav-link">Changelog</a>
+                <a href="#support" class="nav-link">Support</a>
+            </div>
+            <div class="add-bot-small">
+                <a href="https://discord.com/oauth2/authorize?client_id=1339242638892601405&permissions=1738318488141761&integration_type=0&scope=bot+applications.commands" class="add-bot-btn-small"><span class="nova-logo-circle"><img src="images/nova-logo.png" alt="Nova Logo"></span> Add to Discord</a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="NOVA-47">NOVA-47</h1>
+            <p class="subtitle">The Ultimate AI-Powered Discord Bot</p>
+            <p class="description">Experience next-generation AI chat, image generation, economy system, and cross-server networking in one powerful bot.</p>
+            <div class="hero-buttons">
+                <a href="https://discord.com/oauth2/authorize?client_id=1339242638892601405&permissions=1738318488141761&integration_type=0&scope=bot+applications.commands" class="primary-btn add-bot-btn">
+                    <span class="btn-text">Add to Discord</span>
+                    <span class="btn-icon"><i class="fab fa-discord"></i></span>
+                </a>
+                <a href="#documentation" class="secondary-btn">
+                    <span class="btn-text">Documentation</span>
+                    <span class="btn-icon"><i class="fas fa-book"></i></span>
+                </a>
+                <a href="#support" class="secondary-btn">
+                    <span class="btn-text">Support Server</span>
+                    <span class="btn-icon"><i class="fas fa-headset"></i></span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-elements">
+                <div class="floating-element fe-1"><i class="fas fa-robot"></i></div>
+                <div class="floating-element fe-2"><i class="fas fa-comments"></i></div>
+                <div class="floating-element fe-3"><i class="fas fa-image"></i></div>
+                <div class="floating-element fe-4"><i class="fas fa-network-wired"></i></div>
+                <div class="floating-element fe-5"><i class="fas fa-coins"></i></div>
+            </div>
+            <img src="images/nova-bot-preview.png" alt="Nova-47 Bot Preview" class="bot-preview">
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="section-header">
+            <h2>Powerful Features</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3>AI Chatbot</h3>
+                <p>Engage with an advanced AI chatbot with customizable characters and memory management.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-image"></i>
+                </div>
+                <h3>Image Generation</h3>
+                <p>Create stunning AI-generated images with various styles and customization options.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-coins"></i>
+                </div>
+                <h3>Economy System</h3>
+                <p>Build your virtual wealth with a comprehensive economy system including work, shops, and businesses.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+                <h3>Cross-Server Network <span class="soon-tag">[SOON]</span></h3>
+                <p>Connect with other servers through our innovative network and userphone systems.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Leveling System</h3>
+                <p>Track your progress with an engaging leveling system that rewards active participation.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="documentation" id="documentation">
+        <div class="section-header">
+            <h2>Documentation</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="documentation-content">
+            <div class="doc-image">
+                <a href="https://nova-ai-4.gitbook.io/nova47/" target="_blank">
+                    <img src="images/documentation.png" alt="Nova-47 Documentation">
+                </a>
+            </div>
+            <div class="doc-text">
+                <h3>Comprehensive Documentation</h3>
+                <p>Our detailed documentation covers everything you need to know about Nova-47's features, commands, and best practices.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Complete command reference</li>
+                    <li><i class="fas fa-check-circle"></i> Setup guides and tutorials</li>
+                    <li><i class="fas fa-check-circle"></i> Feature-specific documentation</li>
+                    <li><i class="fas fa-check-circle"></i> Best practices and tips</li>
+                </ul>
+                <a href="https://nova-ai-4.gitbook.io/nova47/" class="primary-btn doc-btn" target="_blank">
+                    <span class="btn-text">View Documentation</span>
+                    <span class="btn-icon"><i class="fas fa-external-link-alt"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="support" id="support">
+        <div class="section-header">
+            <h2>Support</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="support-content">
+            <div class="support-text">
+                <h3>Join Our Community</h3>
+                <p>Get help, share feedback, and connect with other Nova-47 users in our official support server.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Direct support from our team</li>
+                    <li><i class="fas fa-check-circle"></i> Community tips and tricks</li>
+                    <li><i class="fas fa-check-circle"></i> Feature announcements and updates</li>
+                    <li><i class="fas fa-check-circle"></i> Bug reporting and feedback</li>
+                </ul>
+                <a href="https://discord.gg/4m46Ck9EnW" class="primary-btn support-btn" target="_blank">
+                    <span class="btn-text">Join Support Server</span>
+                    <span class="btn-icon"><i class="fab fa-discord"></i></span>
+                </a>
+            </div>
+            <div class="support-image">
+                <a href="https://discord.gg/4m46Ck9EnW" target="_blank">
+                    <img src="images/support-server.png" alt="Nova-47 Support Server">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Ready to enhance your Discord server?</h2>
+            <p>Add Nova-47 today and unlock the full potential of AI-powered features!</p>
+            <a href="https://discord.com/oauth2/authorize?client_id=1339242638892601405&permissions=1738318488141761&integration_type=0&scope=bot+applications.commands" class="primary-btn cta-btn">
+                <span class="btn-text">Add to Discord</span>
+                <span class="btn-icon"><i class="fab fa-discord"></i></span>
+            </a>
+        </div>
+        <div class="cta-particles"></div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="images/nova-logo.png" alt="Nova-47 Logo">
+                <span>NOVA-47</span>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Links</h4>
+                    <a href="#">Home</a>
+                    <a href="#features">Features</a>
+                    <a href="#documentation">Documentation</a>
+                    <a href="#support">Support</a>
+                    <a href="changelog.html">Changelog</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <a href="https://nova-ai-4.gitbook.io/nova47/">Documentation</a>
+                    <a href="https://nova-ai-4.gitbook.io/nova47/fundamentals/commands">Command List</a>
+                    <a href="https://nova-ai-4.gitbook.io/nova47/getting-started/quick-start-guide">Quick Start Guide</a>
+                    <a href="https://nova-ai-4.gitbook.io/nova47/getting-started/support-server">Troubleshooting</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Community</h4>
+                    <a href="https://discord.gg/4m46Ck9EnW">Support Server</a>
+                    <a href="https://x.com/Razex477">Follow on X</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Nova-47 Bot. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="js/text-carousel.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/icon-animations.js"></script>
+</body>
+</html>

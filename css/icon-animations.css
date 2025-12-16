@@ -1,0 +1,163 @@
+/* Icon Animations CSS for Nova-47 Website */
+
+/* Feature and Category Icon Animations */
+.feature-icon, .category-icon {
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-icon:hover, .category-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(114, 137, 218, 0.5);
+}
+
+/* Pulse animation for icons */
+@keyframes icon-pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+.icon-pulse {
+    animation: icon-pulse 0.8s ease-in-out;
+}
+
+/* Rotate animation for icons */
+@keyframes icon-rotate {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(15deg); }
+    75% { transform: rotate(-15deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* Bounce animation for icons */
+@keyframes icon-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Shake animation for icons */
+@keyframes icon-shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+/* Apply specific animations to different icons */
+.fa-robot:hover {
+    animation: icon-rotate 0.6s ease-in-out;
+}
+
+.fa-image:hover {
+    animation: icon-pulse 0.6s ease-in-out;
+}
+
+.fa-coins:hover {
+    animation: icon-bounce 0.6s ease-in-out;
+}
+
+.fa-network-wired:hover {
+    animation: icon-shake 0.6s ease-in-out;
+}
+
+.fa-chart-line:hover {
+    animation: icon-pulse 0.6s ease-in-out;
+}
+
+.fa-comments:hover {
+    animation: icon-bounce 0.6s ease-in-out;
+}
+
+/* Checkmark animations */
+.fa-check-circle {
+    color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.fa-check-circle:hover {
+    transform: scale(1.2);
+    text-shadow: 0 0 10px var(--glow-color);
+}
+
+/* Button icon animations */
+.btn-icon i {
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover .btn-icon i,
+.secondary-btn:hover .btn-icon i {
+    animation: icon-pulse 0.6s ease-in-out;
+}
+
+/* Nav link animations */
+.nav-link {
+    position: relative;
+    overflow: hidden;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gradient-1);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Logo animation */
+.logo {
+    transition: all 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.logo-img {
+    transition: all 0.3s ease;
+}
+
+.logo:hover .logo-img {
+    animation: icon-pulse 0.8s ease-in-out;
+}
+
+/* View more link animation */
+.view-more {
+    transition: all 0.3s ease;
+}
+
+.view-more:hover {
+    color: var(--primary-color);
+    transform: translateX(5px);
+}
+
+/* Footer link animations */
+.footer-column a {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.footer-column a::before {
+    content: '→';
+    position: absolute;
+    left: -15px;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.footer-column a:hover {
+    padding-left: 10px;
+    color: var(--primary-color);
+}
+
+.footer-column a:hover::before {
+    opacity: 1;
+    left: -5px;
+}

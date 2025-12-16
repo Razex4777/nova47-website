@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nova-47 changelog - Track updates and new features for the Nova-47 Discord bot.">
+    
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nova47.netlify.app/changelog.html">
+    <meta property="og:title" content="Nova-47 | Changelog">
+    <meta property="og:description" content="Track updates and new features for the Nova-47 Discord bot.">
+    <meta property="og:image" content="https://nova47.netlify.app/images/nova-logo.png">
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nova-47 | Changelog">
+    <meta name="twitter:description" content="Track updates and new features for the Nova-47 Discord bot.">
+    <meta name="twitter:image" content="https://nova47.netlify.app/images/nova-logo.png">
+    
+    <!-- Discord Embed Meta Tags -->
+    <meta name="theme-color" content="#5865F2">
+    
+    <title>Nova-47 | Changelog</title>
+    <link rel="icon" href="images/nova-logo.png" type="image/png">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/atom-one-dark.min.css">
+    <style>
+        /* Changelog specific styles */
+        .changelog-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: rgba(42, 45, 53, 0.7);
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        }
+        
+        .changelog-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .changelog-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+        }
+        
+        .changelog-content h2 {
+            font-size: 1.8rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid rgba(114, 137, 218, 0.3);
+            padding-bottom: 0.5rem;
+        }
+        
+        .changelog-content h3 {
+            font-size: 1.4rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+        
+        .changelog-content ul {
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+        }
+        
+        .changelog-content li {
+            margin-bottom: 0.5rem;
+            position: relative;
+        }
+        
+        .changelog-content p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        
+        .changelog-content pre {
+            background: rgba(30, 33, 43, 0.7);
+            padding: 1rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 1rem 0;
+        }
+        
+        .changelog-content code {
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+        
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 300px;
+        }
+        
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid rgba(114, 137, 218, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--primary-color);
+            animation: spin 1s ease-in-out infinite;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        .error-message {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(220, 53, 69, 0.1);
+            border: 1px solid rgba(220, 53, 69, 0.3);
+            border-radius: 8px;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .changelog-container {
+                padding: 1rem;
+            }
+            
+            .changelog-content h1 {
+                font-size: 2rem;
+            }
+            
+            .changelog-content h2 {
+                font-size: 1.5rem;
+            }
+            
+            .changelog-content h3 {
+                font-size: 1.2rem;
+            }
+            
+            .changelog-content ul {
+                padding-left: 1rem;
+            }
+            
+            .changelog-content li::before {
+                margin-right: 0.5rem;
+                margin-left: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="particles-container" id="particles-js"></div>
+    
+    <!-- Top.gg Vote Button -->
+    <div class="topgg-vote-btn">
+        <a href="https://top.gg/bot/1339242638892601405/vote" target="_blank" class="vote-btn">
+            <div class="vote-icon">
+                <i class="fas fa-arrow-up"></i>
+            </div>
+            <span class="vote-text">Vote on Top.gg</span>
+        </a>
+    </div>
+    
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/nova-logo.png" alt="Nova-47 Logo" class="logo-img">
+                <span>NOVA-47</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html#features" class="nav-link">Features</a>
+                <a href="index.html#commands" class="nav-link">Commands</a>
+                <a href="index.html#documentation" class="nav-link">Documentation</a>
+                <a href="changelog.html" class="nav-link active">Changelog</a>
+                <a href="index.html#support" class="nav-link">Support</a>
+            </div>
+            <div class="add-bot-small">
+                <a href="https://discord.com/oauth2/authorize?client_id=1339242638892601405&permissions=1738318488141761&integration_type=0&scope=bot+applications.commands" class="add-bot-btn-small">Add to Discord</a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section class="changelog">
+        <div class="section-header">
+            <h2>Changelog</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="changelog-container">
+            <div class="changelog-content" id="changelog-content">
+                <div class="loading">
+                    <div class="loading-spinner"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="images/nova-logo.png" alt="Nova-47 Logo">
+                <span>NOVA-47</span>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="index.html#features">Features</a>
+                    <a href="index.html#commands">Commands</a>
+                    <a href="index.html#documentation">Documentation</a>
+                    <a href="changelog.html">Changelog</a>
+                    <a href="index.html#support">Support</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <a href="https://nova-ai-4.gitbook.io/nova47/">Documentation</a>
+                    <a href="https://nova-ai-4.gitbook.io/nova47/fundamentals/commands">Command List</a>
+                    <a href="https://nova-ai-4.gitbook.io/nova47/getting-started/quick-start-guide">Quick Start Guide</a>
+                    <a href="https://nova-ai-4.gitbook.io/nova47/getting-started/support-server">Troubleshooting</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Community</h4>
+                    <a href="https://discord.gg/4m46Ck9EnW">Support Server</a>
+                    <a href="https://x.com/Razex477">Follow on X</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Nova-47 Bot. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        // Markdown parser configuration
+        marked.setOptions({
+            highlight: function(code, lang) {
+                if (lang && hljs.getLanguage(lang)) {
+                    return hljs.highlight(code, { language: lang }).value;
+                }
+                return hljs.highlightAuto(code).value;
+            },
+            breaks: true,
+            gfm: true
+        });
+
+        // Fetch and render the changelog markdown
+        async function loadChangelog() {
+            try {
+                const response = await fetch('changelog.md');
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                const markdown = await response.text();
+                document.getElementById('changelog-content').innerHTML = marked.parse(markdown);
+                // Initialize syntax highlighting
+                document.querySelectorAll('pre code').forEach((block) => {
+                    hljs.highlightBlock(block);
+                });
+            } catch (error) {
+                console.error('Error loading changelog:', error);
+                document.getElementById('changelog-content').innerHTML = `
+                    <div class="error-message">
+                        <h3>Error Loading Changelog</h3>
+                        <p>Sorry, we couldn't load the changelog content. Please try again later.</p>
+                    </div>
+                `;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load changelog content
+            loadChangelog();
+            
+            // Mobile menu toggle
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+            const addBotSmall = document.querySelector('.add-bot-small');
+            
+            if (menuToggle) {
+                menuToggle.addEventListener('click', function() {
+                    navLinks.classList.toggle('active');
+                    addBotSmall.classList.toggle('active');
+                    menuToggle.classList.toggle('active');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
